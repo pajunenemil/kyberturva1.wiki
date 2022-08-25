@@ -6,5 +6,4 @@ Tietoturvallisuuden ja tietosuojan harjoitukset tehdään VMware-virtuaaliympär
 
 
 
-![verkkoympäristö2](https://user-images.githubusercontent.com/97280425/186595656-b8b65fc2-7a5c-4dba-b2fb-7c50fbc5c31d.png)
-
+![VMWare-verkko](https://github.com/pajunenemil/kyberturva1/blob/main/docs/pictures/verkkoymp%C3%A4rist%C3%B62.png)
