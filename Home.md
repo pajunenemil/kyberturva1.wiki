@@ -5,5 +5,6 @@
 Tietoturvallisuuden ja tietosuojan harjoitukset tehdään VMware-virtuaaliympäristössä:
 
 
-![verkkoympäristö](https://user-images.githubusercontent.com/97280425/186591344-5487a4f4-72e8-4d43-a66e-380c38f7d612.png)
+
+![verkkoympäristö2](https://user-images.githubusercontent.com/97280425/186595656-b8b65fc2-7a5c-4dba-b2fb-7c50fbc5c31d.png)
 
