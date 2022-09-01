@@ -20,3 +20,30 @@ Tiedot ovat tarvitsijan saatavilla järjellisessä ajassa. Tiedot eivät pääse
 
 ## Pääsynvalvonta
 Ulkopuoliset henkilöt eivät pääse luvatta käyttämään laitteistoja tai tietoverkkoja. 
+
+## Kiistämättömyys
+Tiedetään kuka tietojärjestelmiä käyttää ja voidaan osoittaa kuka teki muutoksia tietoihin tai katseli niitä. -> lokijärjestelmä ja sähköinen tunnistus eli autentikaatio (authentication)
+
+# Riskien hallinta
+Tietoturvalisuuden ylläpito on osa riskien hallintaa. Siihen kuuluu riskien tunnistaminen(etsiminen, assesment), niiden vaikutusten arviointi (mitä vaikuttaa, jos vahinko tapahtuu, evaluation) sekä miten riskeihin reagoidaan (counter measures)
+
+## Riskikartoitus
+Mitä vahinkoja on tapahtunut ja mitä voisi tapahtua -> realisoituneet riskit ja potentiaaliset riskit sekä tulevaisuus eli uhkakuvat
+
+## Vaikutusten arviointi
+Mitä vahingon tapahtumien aiheuttaa organisaatiolle. Luokitus apuna:
+
+*Hyväksyttävä riski -> ei vaikutusta toimintaan
+*Tavanomainen riski -> haittaa toimintaa, taloudellisa menetyksiä
+*Sietämätön riski -> toiminta keskeytyy tai päättyy kokonaan, suuria taloudellisia menetyksiä, kenties konkurssi
+
+Luokitus voi olla moniportainen tai yksinkertaistettu, kuten edellä.
+
+## Riskin realisoitumisen todennäköisyys
+Miten usein riski todennäköisesti realisoituu esim.
+
+*Äärimmäisen harvoin 0 pistettä
+*n. viiden vuoden sisällä 1 pistettä
+*Vuoden parin välein 2 pistettä
+*Useammin  3 pistettä
+
