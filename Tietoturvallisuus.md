@@ -47,3 +47,4 @@ Miten usein riski todennäköisesti realisoituu esim.
 *Vuoden parin välein 2 pistettä
 *Useammin  3 pistettä
 
+![Riskienevaluointitaulukko](https://user-images.githubusercontent.com/97280425/187872564-3f5b28bb-4169-4c26-a4ee-31465ba8875a.png)
