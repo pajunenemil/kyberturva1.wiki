@@ -56,5 +56,9 @@ Organisaation ylin johto määrittelee hyväksyttävän riskin rajat eli kuinka 
 Riskeiin voi (aina ISO standardien mukaan) reagoida ainoastaan 3:lla tavalla
 
 * Hyväksytään riski, otetaan tietoisesti riski, koska vahinko on vaaraton tai äärimmäisen harvinainen
-* Piennenetään riskiä, tehdään varotoimenpiteitä, ettei vahinkoa sattuisi -> varautudaan 
+* **Piennenetään riskiä**, tehdään varotoimenpiteitä, ettei vahinkoa sattuisi -> varautudaan 
 * Siirretään riski jonkun muun kannettavaksi -> ulkoistaminen tai vastavakuutukset
+
+# RASEKO:n tietojärjestelmät
+
+Rasekolla on n. 400 yksittäistä työasemaa, joitakin omia palvelimia sekä pilveen sijoitettuja tietojärjestelmiä. RASEKO:n tietotekniset palvelut ylläpitävät kampusalueen verkkoja. Internet-yhteyksistä vastaa 3 vuoden välein kilpailutettava operaattori
