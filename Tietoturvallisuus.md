@@ -33,9 +33,9 @@ Mitä vahinkoja on tapahtunut ja mitä voisi tapahtua -> realisoituneet riskit j
 ## Vaikutusten arviointi
 Mitä vahingon tapahtumien aiheuttaa organisaatiolle. Luokitus apuna:
 
-*Hyväksyttävä riski -> ei vaikutusta toimintaan
-*Tavanomainen riski -> haittaa toimintaa, taloudellisa menetyksiä
-*Sietämätön riski -> toiminta keskeytyy tai päättyy kokonaan, suuria taloudellisia menetyksiä, kenties konkurssi
+* Hyväksyttävä riski -> ei vaikutusta toimintaan
+* Tavanomainen riski -> haittaa toimintaa, taloudellisa menetyksiä
+* Sietämätön riski -> toiminta keskeytyy tai päättyy kokonaan, suuria taloudellisia menetyksiä, kenties konkurssi
 
 Luokitus voi olla moniportainen tai yksinkertaistettu, kuten edellä.
 
