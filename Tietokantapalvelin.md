@@ -22,9 +22,14 @@ Täydelinnen konfiguraatio löytyy [Tästä](https://github.com/pajunenemil/kybe
 ## SQL Server -palvelutilit
 Tietokantapalvelimen keskitettyä hallintaa varten luotiin sueraavat tunnukset:
 
-Name	Type	Description	
-DBagent	User		
-DBAnalysis	User		
-DBIntegration	User		
-DBserver	User		
+| Name	| Type	| Description |	
+|---|---|---|
+DBagent	| User	| Hallinta-agentti	
+DBAnalysis	|User | SQL analysis services
+DBIntegration |	User	| SQL integration services	
+DBserver |	User	| SQL server database services	
 
+Kaikkien palvelutunnusten salasana on 'Q2werty'.
+
+## Palomuuri 
+Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö 'SQL Server', joka sallii sisäänulevan liikenteen 'TCP'-porttiin '1433'.
