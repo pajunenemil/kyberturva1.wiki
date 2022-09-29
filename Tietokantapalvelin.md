@@ -16,5 +16,7 @@ Väliaikaishakemisto: C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\O
 Varmuuskopiot: C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Backup
 
 
+Täydelinnen konfiguraatio löytyy 
+
 
 Asennuksen initiaalitiedosto: C:\Program Files\Microsoft SQL Server\150\Setup Bootstrap\Log\20220922_112533\ConfigurationFile.ini
