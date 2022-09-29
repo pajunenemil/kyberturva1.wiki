@@ -17,6 +17,14 @@ Varmuuskopiot: C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Bac
 
 Asennuksen initiaalitiedosto: C:\Program Files\Microsoft SQL Server\150\Setup Bootstrap\Log\20220922_112533\ConfigurationFile.ini
 
-Täydelinnen konfiguraatio löytyy [Tästä]
+Täydelinnen konfiguraatio löytyy [Tästä](https://github.com/pajunenemil/kyberturva1/blob/1ef978e541a25d2970cfe0a06afa6799092d8ff5/Sqlserverconfiguration.txt)
 
+## SQL Server -palvelutilit
+Tietokantapalvelimen keskitettyä hallintaa varten luotiin sueraavat tunnukset:
+
+Name	Type	Description	
+DBagent	User		
+DBAnalysis	User		
+DBIntegration	User		
+DBserver	User		
 
